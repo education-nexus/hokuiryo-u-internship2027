@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>北海道医療大学×沖縄インターンシップ 2027</title>
+<meta name="description" content="薬剤師・歯科医師・リハビリテーション専門職に興味のある沖縄県内の高校生のためのお仕事体験インターンシップ。主催：北海道医療大学">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* Pattern 2 : SAND EDITORIAL — パンフレット裏面の明朝見出し×サンド帯をベースに。縦書きコピー、誌面のような余白、ティールは差し色 */
+  :root{
+    --teal:#04a397; --teal-deep:#00796f; --teal-light:#c9e4e5;
+    --sand:#f8d7ab; --sand-soft:#fadeba; --cream:#fdf6ec; --paper:#fffdf9;
+    --ink:#3f2a23; --ink-soft:#75625a; --line:#eadfce;
+    --pink:#f27179;
+    --serif:"Zen Old Mincho",serif; --sans:"Noto Sans JP",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.85;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--serif);font-weight:900;margin:0;text-wrap:balance}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,253,249,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:1100px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between}
+  .brand{font-family:var(--serif);font-weight:900;font-size:16px;text-decoration:none}
+  .brand small{display:block;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.14em;color:var(--teal-deep);line-height:1}
+  nav.links{display:flex;gap:26px;font-size:13.5px;align-items:center}
+  nav.links a{text-decoration:none}
+  nav.links a:hover{color:var(--teal-deep)}
+  nav.links .nav-cta{border:1.5px solid var(--ink);padding:6px 18px;border-radius:2px;font-weight:700}
+  .menu-btn{display:none;background:none;border:1.5px solid var(--ink);width:42px;height:42px;font-size:17px;cursor:pointer;color:var(--ink)}
+  @media (max-width:880px){
+    nav.links{position:fixed;top:64px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:6px 24px 18px;border-bottom:1px solid var(--line);display:none}
+    nav.links.open{display:flex}
+    nav.links a{padding:12px 0;border-bottom:1px solid var(--line)}
+    nav.links .nav-cta{text-align:center;margin-top:12px}
+    .menu-btn{display:block}
+  }
+
+  /* HERO */
+  .hero{padding:56px 0 0;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:start}
+  .kicker{font-size:12px;letter-spacing:.24em;color:var(--teal-deep);font-weight:700;margin-bottom:18px}
+  .hero h1{font-size:clamp(36px,6.4vw,72px);line-height:1.25;letter-spacing:.02em}
+  .hero h1 .u{background:linear-gradient(transparent 68%,var(--sand-soft) 68%)}
+  .hero .catch{font-family:var(--serif);font-size:clamp(17px,2vw,22px);margin:26px 0 12px}
+  .hero .lead{max-width:46ch;color:var(--ink-soft);font-size:15px;margin:0 0 30px}
+  .tate{writing-mode:vertical-rl;font-family:var(--serif);font-weight:900;font-size:19px;line-height:1.7;letter-spacing:.1em;display:flex;flex-direction:column;align-items:flex-start;gap:6px;white-space:nowrap}
+  .tate span{background:var(--teal);color:#fff;padding:14px 4px}
+  .tate span.alt{background:none;color:var(--ink);padding:14px 0}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.tate{display:none}}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;font-weight:700;font-size:15px;text-decoration:none;border-radius:2px;border:1.5px solid var(--ink);transition:background .2s,color .2s}
+  .btn-main{background:var(--ink);color:#fff}
+  .btn-main:hover{background:var(--teal-deep);border-color:var(--teal-deep)}
+  .btn-ghost:hover{background:var(--cream)}
+  .btn[aria-disabled="true"]{background:#c8bcb3;border-color:#c8bcb3;color:#fff;cursor:not-allowed}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+
+  /* COUNTER — sand band */
+  .band{background:var(--sand);margin-top:56px;padding:34px 0}
+  .ticket{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
+  @media (max-width:860px){.ticket{grid-template-columns:1fr;gap:22px}}
+  .ticket .label{font-size:12px;letter-spacing:.2em;font-weight:700;color:var(--teal-deep)}
+  .ticket h2{font-size:26px;margin:4px 0 8px}
+  .ticket .state{display:inline-block;background:var(--ink);color:#fff;font-size:12.5px;font-weight:700;padding:3px 14px}
+  body[data-entry="full"] .ticket .state,body[data-entry="closed"] .ticket .state{background:var(--pink)}
+  .num{font-family:var(--serif);font-weight:900;font-size:88px;line-height:1;display:flex;align-items:baseline;gap:8px}
+  .num small{font-size:22px}
+  .num .cap{font-size:22px;color:var(--ink-soft);margin-left:6px}
+  .gauge{height:12px;background:rgba(63,42,35,.14);margin-top:12px;position:relative}
+  .gauge i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--teal);transition:width 1s ease}
+  .gauge-meta{display:flex;justify-content:space-between;font-size:12.5px;margin-top:6px}
+  .ticket ul{list-style:none;margin:0;padding:0;font-size:13.5px;min-width:250px}
+  .ticket li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(63,42,35,.2);padding:7px 0}
+  .ticket li b{font-family:var(--serif);font-size:18px}
+  .ticket li[data-state="full"] b{color:var(--pink)}
+  .updated{font-size:12px;color:var(--ink-soft);margin-top:10px}
+
+  section{padding:80px 0}
+  .cream{background:var(--cream)}
+  .sec-head{display:grid;grid-template-columns:200px 1fr;gap:30px;margin-bottom:40px;align-items:end}
+  @media (max-width:760px){.sec-head{grid-template-columns:1fr;gap:6px}}
+  .sec-head .en{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--teal-deep);border-top:2px solid var(--ink);padding-top:10px}
+  .sec-head h2{font-size:clamp(26px,3.6vw,38px);line-height:1.4}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  @media (max-width:860px){.two{grid-template-columns:1fr;gap:30px}}
+  .lede p{margin:0 0 16px;font-size:15.5px}
+  .objlist{list-style:none;margin:0;padding:0}
+  .about-img{margin:0;align-self:center}
+  .about-img img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 30px rgba(60,40,20,.12)}
+  .objlist li{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .objlist b{font-family:var(--serif);font-size:28px;color:var(--teal);line-height:1}
+
+  .course-row{display:grid;grid-template-columns:190px 1fr 200px;gap:34px;padding:28px 0;border-top:1px solid var(--line);align-items:start}
+  .course-row:last-child{border-bottom:1px solid var(--line)}
+  @media (max-width:860px){.course-row{grid-template-columns:1fr;gap:12px}}
+  .c-date{font-family:var(--serif);font-weight:900;font-size:46px;line-height:1}
+  .c-date small{font-size:16px;display:block;margin-top:6px;color:var(--teal-deep)}
+  .course-row h3{font-size:24px;margin-bottom:10px}
+  .course-row p{margin:0 0 8px;font-size:14.5px;color:var(--ink-soft)}
+  .course-row .who{font-size:13px;color:var(--ink-soft);columns:2;column-gap:20px}
+  @media (max-width:560px){.course-row .who{columns:1}}
+  .seat{background:var(--paper);border:1px solid var(--line);padding:16px 18px}
+  .seat .t{font-size:12px;letter-spacing:.1em;color:var(--teal-deep);font-weight:700}
+  .seat .n{font-family:var(--serif);font-size:30px;font-weight:900;line-height:1.2}
+  .seat .n small{font-size:14px;color:var(--ink-soft)}
+  .seat .gauge{height:6px;margin-top:8px}
+  .seat .st{font-size:12px;margin-top:6px;font-weight:700}
+  [data-state="full"] .seat .st,[data-state="full"] .seat .n{color:var(--pink)}
+
+  .sched{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-left:1px solid var(--line)}
+  @media (max-width:860px){.sched{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.sched{grid-template-columns:1fr}}
+  .sched div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-top:3px solid var(--teal);padding:22px 20px;background:var(--paper)}
+  .sched .d{font-family:var(--serif);font-weight:900;font-size:32px;line-height:1}
+  .sched .d small{font-size:14px;margin-left:4px}
+  .sched h3{font-size:16px;margin:12px 0 6px}
+  .sched p{margin:0;font-size:13px;color:var(--ink-soft)}
+
+  dl.spec{display:grid;grid-template-columns:180px 1fr;margin:0;border-top:1px solid var(--ink)}
+  dl.spec dt,dl.spec dd{padding:14px 0;border-bottom:1px solid var(--line);margin:0;font-size:14.5px}
+  dl.spec dt{font-family:var(--serif);font-weight:900}
+  @media (max-width:600px){dl.spec{grid-template-columns:1fr}dl.spec dt{border-bottom:none;padding-bottom:0}}
+
+  .voices{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+  @media (max-width:760px){.voices{grid-template-columns:1fr}}
+  .voice{background:var(--paper);padding:28px;border-left:4px solid var(--teal)}
+  .voice q{display:block;font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.7;margin-bottom:14px;quotes:"「" "」"}
+  .voice p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+  .voice .who{margin-top:14px;font-size:13px;font-weight:700;color:var(--ink)}
+  .voice-note{margin:18px 0 0;font-size:13.5px;color:var(--ink-soft);text-align:right}
+  @media (max-width:760px){.voice-note{text-align:left}}
+  .stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+  .stats div{font-size:12.5px;color:var(--ink-soft)}
+  .stats b{display:block;font-family:var(--serif);font-size:34px;color:var(--ink);line-height:1.1}
+  .stats b small{font-size:16px}
+  .pass{margin-top:36px;padding-top:26px;border-top:1px solid var(--line)}
+  .pass-ttl{margin:0 0 18px;font-family:var(--serif);font-size:20px;font-weight:700}
+  .pass-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 16px}
+  .pass-grid li{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+  .pass-tag{display:block;width:100%;padding:5px 6px;border-radius:999px;background:#e9e2da;color:var(--ink);font-size:13px;font-weight:700;line-height:1.4;white-space:nowrap}
+  .pass-grid li.rel .pass-tag{background:var(--teal);color:#fff}
+  .pass-sub{font-size:10.5px;color:var(--ink-soft);margin-top:3px;line-height:1.2}
+  .pass-grid b{display:block;margin-top:6px;font-family:var(--serif);font-size:clamp(30px,3.6vw,42px);line-height:1.1;color:var(--ink)}
+  .pass-grid li.rel b{color:var(--teal-deep)}
+  .pass-grid b small{font-size:.45em;margin-left:1px}
+  .pass-avg{font-size:12px;color:var(--ink-soft);margin-top:2px}
+  .pass-note{font-size:12px;color:var(--ink-soft);margin:18px 0 0}
+  .pass-note .nb{display:inline-block}
+  @media (max-width:860px){.pass-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:560px){.pass-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.pass-grid b{font-size:34px}}
+
+  .steps{counter-reset:s;display:grid;gap:0}
+  .steps li{list-style:none;display:grid;grid-template-columns:80px 1fr auto;gap:20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+  .steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:36px;font-weight:900;color:var(--teal)}
+  .steps h3{font-size:19px}
+  .steps p{margin:2px 0 0;font-size:13.5px;color:var(--ink-soft)}
+  .steps a{font-weight:700;font-size:13.5px;white-space:nowrap}
+  @media (max-width:600px){.steps li{grid-template-columns:56px 1fr}.steps li a{grid-column:2}}
+  ol.steps{padding:0;margin:0;border-top:1px solid var(--ink)}
+
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media (max-width:760px){.contact{grid-template-columns:1fr}}
+  .contact .tel{font-family:var(--serif);font-weight:900;font-size:clamp(32px,5vw,48px);text-decoration:none;display:block;line-height:1.2}
+  .contact p{margin:4px 0;font-size:14px}
+
+  dl.spec dd .nlist{margin:0;padding-left:1.6em;list-style:none;counter-reset:n}
+  dl.spec dd .nlist li{counter-increment:n;position:relative;padding:2px 0}
+  dl.spec dd .nlist li::before{content:"（" counter(n) "）";position:absolute;left:-2.3em;color:var(--teal-deep);font-weight:700}
+  dl.spec dd .dd-note{margin:12px 0 0;padding:14px 16px;background:var(--paper);border-left:3px solid var(--teal);font-size:14px;color:var(--ink-soft)}
+  dl.spec dd ol + p{margin-top:12px}
+  @media (max-width:600px){dl.spec dd .nlist{padding-left:2.4em}}
+
+  .parents{max-width:820px;margin:0 auto;background:var(--cream);border:1px solid var(--line);border-top:4px solid var(--teal);padding:34px 40px;font-size:15.5px;line-height:1.9}
+  .parents p{margin:0 0 14px}
+  .parents .parents-lead{font-family:var(--serif);font-weight:600;font-size:clamp(17px,2.2vw,20px);line-height:1.9;color:var(--ink)}
+  .parents .parents-call{margin:22px 0 0;padding-top:18px;border-top:1px dashed var(--line);font-family:var(--serif);font-weight:900;font-size:clamp(17px,2.2vw,21px);color:var(--teal-deep);text-align:center}
+  @media (max-width:600px){.parents{padding:26px 20px;font-size:15px}.parents .parents-lead br{display:none}}
+  .parents .nb{display:inline-block}
+  .brand .nb{display:inline-block}
+  .form1{margin-top:28px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);padding:24px 30px;font-size:14.5px;line-height:1.85}
+  .form1 p{margin:0 0 12px}
+  .form1-ttl{margin:0 0 14px;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--ink)}
+  .form1-note{font-size:13.5px;color:var(--ink-soft);padding-left:1em;text-indent:-1em}
+  .btn-dl{margin-top:8px;background:#fff;color:var(--teal-deep);border-color:var(--teal-deep);min-height:44px;line-height:1.5}
+  .btn-dl:hover{background:var(--teal-deep);color:#fff}
+  .btn-dl[aria-disabled="true"]{background:#eee;border-color:#ccc;color:#888;cursor:default}
+  @media (max-width:600px){.form1{padding:22px 18px;font-size:14px}.btn-dl{display:flex;justify-content:center;padding:14px 16px;font-size:14px;text-align:center}}
+  @media (max-width:600px){.parents .nb{display:inline}}
+  .contact-lead{margin:-20px 0 28px;font-size:15.5px}
+  .univ{max-width:820px;margin:0 auto;text-align:center}
+  #university{padding:64px 0}
+  .univ p{margin:-20px 0 24px;font-size:15.5px}
+  @media (max-width:600px){.univ .btn{display:flex;justify-content:center;padding:14px 16px;font-size:14px}}
+
+  footer{border-top:1px solid var(--line);padding:30px 24px 40px;text-align:center;font-size:12.5px;color:var(--ink-soft)}
+  footer p{margin:4px 0}
+
+  /* ===== Responsive / Mobile tuning（PC・スマホ・iPhone 共通） ===== */
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{overflow-wrap:break-word}
+  header,.top,.entrybar .in{-webkit-backdrop-filter:blur(6px)}
+  a,button,summary{-webkit-tap-highlight-color:rgba(4,163,151,.18);touch-action:manipulation}
+  h1,h2,h3,.catch{word-break:auto-phrase;overflow-wrap:anywhere}
+  .counter h2,.panel h2,.ticket h2,.status h2,.live h2{word-break:keep-all}
+  [class*="grid"]>*,.dash>*,.ticket>*,.two>*{min-width:0}
+  a[href^="mailto:"]{display:inline-block;padding:8px 0;word-break:break-all}
+  .step a,.steps li>a,.apply ol a{display:inline-flex;align-items:center;min-height:44px}
+  @media (max-width:600px){ .brand{line-height:1.35} }
+  @media (max-width:420px){.brand small{display:none}.brand{font-size:15px}.hero h1{font-size:clamp(28px,8.4vw,36px)}}
+  @media (max-width:600px){.num{font-size:64px;flex-wrap:wrap}.hero{padding-top:40px}section{padding:56px 0}#university{padding:48px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="#top"><small>HEALTH SCIENCES UNIVERSITY OF HOKKAIDO</small><span class="nb">北海道医療大学×</span><span class="nb">沖縄インターンシップ</span></a>
+    <nav class="links" id="navLinks">
+      <a href="#about">想い</a>
+      <a href="#course">コース</a>
+      <a href="#schedule">日程</a>
+      <a href="#requirement">募集要項</a>
+      <a href="#voice">先輩の声</a>
+      <a href="#parents">保護者の方へ</a>
+      <a href="#contact">お問い合わせ</a>
+      <a href="#apply" class="nav-cta">申込む</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="メニュー">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">2027 INTERNSHIP ／ 薬剤師・歯科医師・リハビリテーション専門職</div>
+      <h1>インターンシップで、<br><span class="u">見えてくる</span><br>未来の私。</h1>
+      <p class="catch">健康と笑顔の架け橋に。誰かの役に立てる未来がここから始まる。</p>
+      <p class="lead">沖縄県内の高校生を対象に、薬局・病院・歯科医院の現場で「本物」に触れるお仕事体験。主催は北海道医療大学です。</p>
+      <div class="cta-row">
+        <a class="btn btn-main" data-apply href="#apply">参加を申し込む</a>
+        <a class="btn btn-ghost" href="#course">コースを見る</a>
+      </div>
+    </div>
+    <div class="tate" aria-hidden="true">
+      <span>「薬剤師」「歯科医師」「リハビリテーション専門職」に</span>
+      <span class="alt">興味のある高校生・保護者のみなさまへ</span>
+    </div>
+  </div>
+
+  <div class="band" aria-live="polite">
+    <div class="wrap ticket">
+      <div>
+        <div class="label"></div>
+        <h2>未来への一歩を、ここから。</h2>
+        <!-- <span class="state" data-status-label>読み込み中</span> -->
+      </div>
+      <!-- <div>
+        <div style="font-size:13px">現在のお申し込み人数</div>
+        <div class="num"><span data-total-count>—</span><small>名</small><span class="cap">／ 定員 <span data-total-cap>—</span>名</span></div>
+        <div class="gauge"><i data-total-bar></i></div>
+        <div class="gauge-meta"><span>Googleフォーム連動・自動更新</span><span>申込状況 <span data-total-pct>—</span>%</span></div>
+      </div>
+      <div>
+        <ul>
+          <li data-course="pharmacist"><span>薬剤師</span><span><b data-c-count>—</b> / <span data-c-cap>40</span>名</span></li>
+          <li data-course="rehab"><span>リハビリテーション専門職</span><span><b data-c-count>—</b> / <span data-c-cap>15</span>名</span></li>
+          <li data-course="dentist"><span>歯科医師</span><span><b data-c-count>—</b> / <span data-c-cap>30</span>名</span></li>
+        </ul>
+        <div class="updated" data-updated></div>
+      </div> -->
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">01 — ABOUT</span><h2>なぜ、いま「お仕事体験」なのか。</h2></div>
+    <div class="two">
+      <div class="lede">
+        <p>薬剤師・歯科医師・リハビリテーション専門職は、高度な知識と資格を必要とする仕事です。高校での学びに加え、進学してさらに専門性を身につける必要があります。</p>
+        <p>そのために、どんな学びが必要なのか。現役の先生方と医療現場の協力のもと、高校生のための特別なプログラムをご用意しました。「本物」に触れることで、将来につながる一歩を踏み出しませんか。</p>
+      </div>
+      <!-- <ul class="objlist">
+        <li><b>01</b>進路選択への積極性を醸成する</li>
+        <li><b>02</b>進学目的を明確化させ、学習意欲を向上させる</li>
+        <li><b>03</b>働くこと、生きることの尊さを実感させ、勤労観、職業観を醸成する</li>
+        <li><b>04</b>社会的・職業的自立に向け、必要な基盤となる能力や態度を育成する</li>
+      </ul> -->
+      <figure class="about-img">
+        <picture>
+          <source srcset="images/about.webp" type="image/webp">
+          <img src="images/about.jpg" width="1200" height="675" loading="lazy" decoding="async"
+               alt="医療の道を見つめる高校生と、薬剤師・歯科医師・リハビリテーション専門職として働く姿のイラスト">
+        </picture>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="course" class="cream">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">02 — COURSE</span><h2>3つのお仕事体験</h2></div>
+    <div class="course-row" data-course="pharmacist">
+      <div class="c-date">3/27<small>土曜日 ／ 県内各事業所</small></div>
+      <div>
+        <h3>薬剤師インターンシップ</h3>
+        <p>午前は薬局見学、午後は薬剤師のお仕事体験。調剤の流れや患者さんとの関わりを現場で学びます。</p>
+        <p style="font-size:13px">実施事業所（予定）：豊見城中央病院／あいらんど薬局／とくりん薬局／すこやか薬局／その他</p>
+      </div>
+      <div class="seat"><div class="t">残り枠</div><div class="n"><span data-c-remain>—</span><small> 名 ／ 定員40名</small></div><div class="gauge"><i data-c-bar></i></div><div class="st" data-c-state>確認中</div></div>
+    </div>
+    <div class="course-row" data-course="rehab">
+      <div class="c-date">3/27<small>土曜日 ／ 県内各事業所</small></div>
+      <div>
+        <h3>リハビリテーション専門職インターンシップ</h3>
+        <p>午前にリハビリテーションの現場を見学し、進学相談会に参加します。理学療法士・作業療法士・言語聴覚士の仕事を知るきっかけに。</p>
+      </div>
+      <div class="seat"><div class="t">残り枠</div><div class="n"><span data-c-remain>—</span><small> 名 ／ 定員15名</small></div><div class="gauge"><i data-c-bar></i></div><div class="st" data-c-state>確認中</div></div>
+    </div>
+    <div class="course-row" data-course="dentist">
+      <div class="c-date">3/28<small>日曜日 ／ 現役の先生方が講師</small></div>
+      <div>
+        <h3>歯科医師インターンシップ</h3>
+        <p>午後、歯科医師のお仕事を体験。県内で活躍する現役の先生方が講師を務めます。</p>
+        <div class="who">高良 正一郎 先生（よつ葉歯科）<br>外間 宏亨 先生（ほかまデンタルクリニック）<br>外間 宏行 先生（ほかま歯科クリニック）<br>護得久 朝滋 先生（新里歯科・矯正歯科）<br>佐和田 勇貴 先生（安谷屋歯科医院）</div>
+      </div>
+      <div class="seat"><div class="t">残り枠</div><div class="n"><span data-c-remain>—</span><small> 名 ／ 定員30名</small></div><div class="gauge"><i data-c-bar></i></div><div class="st" data-c-state>確認中</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">03 — SCHEDULE</span><h2>日程</h2></div>
+    <div class="sched">
+      <div><span class="d">3/13<small>土</small></span><h3>事前学習</h3><p>沖縄県立博物館・美術館 博物館講座室（那覇市おもろまち3-1-1）。現役大学生に直接質問できます。</p></div>
+      <div><span class="d">3/27<small>土</small></span><h3>薬剤師・リハビリテーション専門職</h3><p>県内各事業所にて。開催場所は決定次第お知らせします。</p></div>
+      <div><span class="d">3/28<small>日</small></span><h3>歯科医師</h3><p>午後のお仕事体験。現役の先生方が講師です。</p></div>
+      <div><span class="d">27・28</span><h3>大学進学相談会</h3><p>父母の皆様への相談会も同時開催します。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="requirement" class="cream">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">04 — REQUIREMENTS</span><h2>募集要項</h2></div>
+    <dl class="spec">
+      <dt>目的</dt><dd>
+        <ol class="nlist">
+          <li>進路選択への積極性を醸成する</li>
+          <li>進学目的を明確化させ、学習意欲を向上させる</li>
+          <li>働くこと、生きることの尊さを実感させ、勤労観、職業観を醸成する</li>
+          <li>社会的・職業的自立に向け、必要な基盤となる能力や態度を育成する</li>
+        </ol>
+        <p class="dd-note">上記を目的として、高等学校卒業段階では就業できない高度な知識・技能を要する職業として、または高度な資格を要する薬剤師・歯科医師職等の事業所におけるお仕事体験（インターンシップ）を実施する。</p>
+      </dd>
+      <dt>参加対象</dt><dd>沖縄県内の高等学校に通う生徒</dd>
+      <dt>参加条件</dt><dd>
+        <ol class="nlist">
+          <li>自らの進路を積極的に考え、将来の職業等について明確な展望を持つ意欲の高い者</li>
+          <li>インターンシップを指定する日程に参加できる者</li>
+          <li>参加について保護者の承諾を得られる者</li>
+        </ol>
+      </dd>
+      <dt>募集定員</dt><dd>薬剤師 40名　リハビリテーション専門職 15名　歯科医師 30名</dd>
+      <dt>申込期間</dt><dd>2027年1月〜2月28日（定員に達し次第締切）</dd>
+      <dt>参加費</dt><dd>
+        <ol class="nlist">
+          <li>参加費は無料</li>
+          <li>事前学習及びお仕事体験に係る経費（交通費、昼食代、調べ学習での通信費等）については個人負担とする</li>
+          <li>就業体験実施中の傷害保険・損害保険については、運営事務局で加入する</li>
+        </ol>
+      </dd>
+      <dt>選考結果</dt><dd>参加生徒とその保護者へ通知</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">05 — VOICE</span><h2>沖縄出身の先輩から。</h2></div>
+    <div class="voices">
+      <div class="voice"><q>沖縄とは対照的な北海道で、雪国ならではの生活を経験したかった。</q><p>沖縄県には薬学部がないため、県外へ。図書館やラウンジで勉強し、休日は友人と札幌へ。メリハリのある学生生活を送っています。</p><div class="who">薬学部 薬学科 6年生　Ｓ．Ｍさん（向陽高校卒）</div></div>
+      <div class="voice"><q>オープンキャンパスで感じた、学生と先生の温かい雰囲気が決め手でした。</q><p>友達と夕ご飯を作ったり、旅行に出かけたり。沖縄県人会では大学祭で沖縄そばやサーターアンダギーを販売しました。</p><div class="who">歯学部 歯学科 4年生　Ｒ．Ｋさん（那覇国際高校卒）</div></div>
+    </div>
+    <p class="voice-note">詳しいメッセージの内容はパンフレットをご覧ください。</p>
+    <div class="pass">
+      <h3 class="pass-ttl">安定した薬剤師・歯科医師・リハビリテーション専門職 国家試験の合格率</h3>
+      <ul class="pass-grid">
+        <li class="rel"><span class="pass-tag">薬剤師</span><b>98.7<small>%</small></b><span class="pass-avg">（全国平均：86.3%）</span></li>
+        <li class="rel"><span class="pass-tag">歯科医師</span><b>89.7<small>%</small></b><span class="pass-avg">（全国平均：80.2%）</span></li>
+        <li><span class="pass-tag">看護師</span><b>95.3<small>%</small></b><span class="pass-avg">（全国平均：94.1%）</span></li>
+        <li><span class="pass-tag">社会福祉士</span><b>76.9<small>%</small></b><span class="pass-avg">（全国平均：78.4%）</span></li>
+        <li><span class="pass-tag">精神保健福祉士</span><b>72.7<small>%</small></b><span class="pass-avg">（全国平均：85.4%）</span></li>
+        <li><span class="pass-tag">公認心理師</span><span class="pass-sub">※大学院修了生</span><b>83.3<small>%</small></b><span class="pass-avg">（全国平均：60.0%）</span></li>
+        <li class="rel"><span class="pass-tag">理学療法士</span><b>100<small>%</small></b><span class="pass-avg">（全国平均：94.9%）</span></li>
+        <li class="rel"><span class="pass-tag">作業療法士</span><b>100<small>%</small></b><span class="pass-avg">（全国平均：96.6%）</span></li>
+        <li class="rel"><span class="pass-tag">言語聴覚士</span><b>81.8<small>%</small></b><span class="pass-avg">（全国平均：81.3%）</span></li>
+        <li><span class="pass-tag">臨床検査技師</span><b>98.4<small>%</small></b><span class="pass-avg">（全国平均：93.3%）</span></li>
+      </ul>
+      <p class="pass-note">※合格率は2026年 本学新卒（2026年3月 厚生労働省発表）。<span class="nb">緑色は本インターンシップに関連する職種です。</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="apply" class="cream">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">06 — ENTRY</span><h2>お申込み方法</h2></div>
+    <ol class="steps">
+      <li><div><h3>参加申込</h3><p>氏名・学年・連絡先・希望コースを登録します。</p></div><a data-apply href="#apply">フォームを開く →</a></li>
+      <li><div><h3>志望理由書</h3><p>参加の動機や興味のある職種についてご記入ください。</p></div><a data-form="reason" href="#apply">フォームを開く →</a></li>
+      <li><div><h3>写真・動画掲載承諾確認</h3><p>当日の記録写真・動画の掲載可否についてご回答ください。</p></div><a data-form="consent" href="#apply">フォームを開く →</a></li>
+    </ol>
+    <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center">
+      <a class="btn btn-main" data-apply href="#apply">参加を申し込む（Googleフォーム）</a>
+      <p style="margin:0;font-size:13px;color:var(--ink-soft);flex:1;min-width:260px">参加決定後、「参加申込兼承諾書（様式1）」への保護者さまのご署名をお願いします。</p>
+    </div>
+    <div class="form1">
+      <h3 class="form1-ttl">【参加申込兼承諾書（様式１）について】</h3>
+      <p>本インターンシップにお申込みいただき、参加が決定した後に、「参加申込兼承諾書（様式１）」に保護者からのサインが必要となります。下記のリンクより「参加申込兼承諾書（様式１）」をダウンロードし必要事項をご記入の上、事前学習会にご提出お願い致します。</p>
+      <p class="form1-note">※参加申込兼承諾書をダウンロードや印刷が難しい場合は、事前学習会にて「参加申込兼承諾書（様式１）」を配布しますので、必要事項をご記入の上、インターンシップ当日に事務局へ提出をお願い致します。</p>
+      <p>インターンシップ当日に係る保険加入を事務局にて行いますので、保護者さまからの参加承諾は必須となりますこと、予めご理解を賜りたく存じます。よろしくお願い申し上げます。</p>
+      <a class="btn btn-dl" data-download="form1" href="#apply" download><span aria-hidden="true">⬇</span><span data-dl-label>参加申込兼承諾書（様式１）をダウンロード</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="parents">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">07 — FOR PARENTS</span><h2>保護者のみなさまへ</h2></div>
+    <div class="parents">
+      <p class="parents-lead"><span class="nb">「北海道医療大学主催 インターンシップ」は、</span><br><span class="nb">沖縄県内の高校生を対象に実施している</span> <span class="nb">お仕事体験（インターンシップ）プログラムです。</span></p>
+      <p>お子さまが目指している職業を実体験することでのさまざまな気づきや、知らなかった多様な業種・職業の中にも自分の学びが活かされていることを知り、職業選択の幅を広げ、自分と社会の持続可能な幸せのために、これから自分は「何をしたいのか？」「何をすべきなのか？」といった、自らの将来と社会の発展も視野に入れ、主体的に早い時期での進路選択につなげることをねらいとして取組みます。</p>
+      <p>お仕事体験だけでなく、これから先の進路を見据えた事前学習など、お子さまの自己実現につながるプログラムです！</p>
+      <p class="parents-call">ご家庭でもお子さんの将来に向けて、この機会に ご一緒に考えませんか？</p>
+    </div>
+  </div>
+</section>
+
+<section id="university" class="cream">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">08 — UNIVERSITY</span><h2>北海道医療大学について</h2></div>
+    <div class="univ">
+      <p>主催の北海道医療大学の学部・学科、入試情報などは、大学公式ホームページをご覧ください。</p>
+      <a class="btn btn-main" href="https://www.hoku-iryo-u.ac.jp/" target="_blank" rel="noopener">北海道医療大学 公式ホームページ<span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="en">09 — CONTACT</span><h2>お問い合わせ</h2></div>
+    <p class="contact-lead">ご不明な点がございましたらお気軽にお問い合わせください</p>
+    <div class="contact">
+      <div>
+        <a class="tel" href="tel:08085895202">080-8589-5202</a>
+        <p>平日 9時〜18時</p>
+      </div>
+      <div>
+        <p><b>運営事務局／株式会社JOY ON</b></p>
+        <p>担当：野甫（のほ）・名嘉眞（なかま）</p>
+        <p>Mail：<a href="mailto:info@joyon-oki.com">info@joyon-oki.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>主催：北海道医療大学　／　共催：北海道医療大学 後援会 沖縄支部、社会医療法人 友愛会　／　後援：沖縄県</p>
+  <p>運営事務局：株式会社JOY ON</p>
+</footer>
+
+<script>
+  const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+</script>
+<script src="js/config.js"></script>
+<script src="js/entry-counter.js"></script>
+</body>
+</html>
