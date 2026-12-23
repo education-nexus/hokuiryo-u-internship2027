@@ -298,7 +298,9 @@
     u = String(u || '');
     var m = u.match(/drive\.google\.com\/file\/d\/([\w-]+)/) || u.match(/drive\.google\.com\/(?:open|uc)\?(?:.*&)?id=([\w-]+)/);
     if (m) return 'https://drive.google.com/uc?export=download&id=' + m[1];
-    return /^https:\/\//.test(u) ? u : '';
+    if (/^https:\/\//.test(u)) return u;
+    // サイト内の相対パス（例：files/youshiki1_2027.pdf）はそのまま使う
+    return /^[\w.\-\/]+$/.test(u) && !/^\/\//.test(u) ? u : '';
   }
   $$('[data-download]').forEach(function (a) {
     var url = driveDownloadUrl((C.DOWNLOADS || {})[a.getAttribute('data-download')]);

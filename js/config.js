@@ -21,11 +21,11 @@ window.INTERN_CONFIG = {
     consent: 'https://docs.google.com/forms/d/e/1FAIpQLSeFRGvE9al9qn4O-aYvNsogKdYV4zsjLR1stGNPNOZjUJPEQw/viewform'  // 写真・動画掲載承諾確認
   },
 
-  // ★ ダウンロード用ファイル（Googleドライブの共有リンクをそのまま貼り付け）
+  // ★ ダウンロード用ファイル（サイト内のファイルパス、またはGoogleドライブの共有リンク）
   //    ドライブでファイルを右クリック →「共有」→ 一般的なアクセスを
   //    「リンクを知っている全員（閲覧者）」にしてから「リンクをコピー」してください。
   DOWNLOADS: {
-    form1: '' // 参加申込兼承諾書（様式１）
+    form1: 'files/youshiki1_2027.pdf' // 参加申込兼承諾書（様式１）※サイト内のファイルパスも可
   },
 
   // コースと定員（key は GAS 側の集計キーと一致させる）
