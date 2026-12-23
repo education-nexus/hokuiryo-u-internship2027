@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>北海道医療大学×沖縄インターンシップ 2027</title>
-<meta name="description" content="薬剤師・歯科医師・リハビリテーション専門職に興味のある沖縄県内の高校生のためのお仕事体験インターンシップ。主催：北海道医療大学">
+<meta name="description" content="薬剤師・歯科医師・リハビリテーション専門職に興味のある沖縄県内の高校生のためのお仕事体験インターンシップ。主催：北海道医療大学、医療法人博愛会">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@600;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -45,6 +45,13 @@
   .hero{padding:56px 0 0;position:relative}
   .hero-grid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:start}
   .kicker{font-size:12px;letter-spacing:.24em;color:var(--teal-deep);font-weight:700;margin-bottom:18px}
+  /* 第4回バッジ（縦書きコピーと同じティールの角版） */
+  .edition{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+  .ed-badge{display:inline-flex;align-items:baseline;background:var(--teal);color:#fff;font-family:var(--serif);font-weight:900;font-size:19px;line-height:1;padding:8px 16px 10px;letter-spacing:.04em;flex-shrink:0}
+  .ed-badge b{font-size:50px;margin:0 4px;letter-spacing:0}
+  .ed-txt{font-family:var(--serif);font-weight:600;font-size:clamp(15px,1.8vw,18px);line-height:1.6;background:linear-gradient(transparent 62%,var(--sand-soft) 62%)}
+  .ed-txt .nb{display:inline-block}
+  @media (max-width:600px){.edition{gap:12px;margin-bottom:18px}.ed-badge{font-size:16px;padding:6px 12px 8px}.ed-badge b{font-size:40px}.ed-txt{font-size:14px}}
   .hero h1{font-size:clamp(36px,6.4vw,72px);line-height:1.25;letter-spacing:.02em}
   .hero h1 .u{background:linear-gradient(transparent 68%,var(--sand-soft) 68%)}
   .hero .catch{font-family:var(--serif);font-size:clamp(17px,2vw,22px);margin:26px 0 12px}
@@ -59,6 +66,11 @@
   .btn-ghost:hover{background:var(--cream)}
   .btn[aria-disabled="true"]{background:#c8bcb3;border-color:#c8bcb3;color:#fff;cursor:not-allowed}
   .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  /* パンフレットPDFボタン：様式１のダウンロードボタンと同じティール線 */
+  .btn-pdf{background:#fff;color:var(--teal-deep);border-color:var(--teal-deep)}
+  .btn-pdf:hover{background:var(--teal-deep);color:#fff}
+  .btn-pdf small{font-size:12px;font-weight:500;margin-left:-6px}
+  @media (max-width:600px){.cta-row .btn{flex:1 1 calc(50% - 7px);justify-content:center;padding:14px 12px;font-size:14px}.cta-row .btn-main{flex-basis:100%}}
 
   /* COUNTER — sand band */
   .band{background:var(--sand);margin-top:56px;padding:34px 0}
@@ -96,6 +108,9 @@
   .objlist li{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
   .objlist b{font-family:var(--serif);font-size:28px;color:var(--teal);line-height:1}
 
+  .notice{margin:-16px 0 28px;padding:12px 18px;background:var(--paper);border-left:3px solid var(--teal);font-size:14px;line-height:1.75}
+  .notice b{color:var(--teal-deep);margin-right:.5em}
+  .notice .nb{display:inline-block}
   .course-row{display:grid;grid-template-columns:190px 1fr 200px;gap:34px;padding:28px 0;border-top:1px solid var(--line);align-items:start}
   .course-row:last-child{border-bottom:1px solid var(--line)}
   @media (max-width:860px){.course-row{grid-template-columns:1fr;gap:12px}}
@@ -238,13 +253,18 @@
 <section class="hero" id="top" style="padding-bottom:0">
   <div class="wrap hero-grid">
     <div>
+      <div class="edition">
+        <span class="ed-badge">第<b>4</b>回</span>
+        <span class="ed-txt">おかげさまで、<span class="nb">4回目の開催となりました。</span></span>
+      </div>
       <div class="kicker">2027 INTERNSHIP ／ 薬剤師・歯科医師・リハビリテーション専門職</div>
       <h1>インターンシップで、<br><span class="u">見えてくる</span><br>未来の私。</h1>
       <p class="catch">健康と笑顔の架け橋に。誰かの役に立てる未来がここから始まる。</p>
-      <p class="lead">沖縄県内の高校生を対象に、薬局・病院・歯科医院の現場で「本物」に触れるお仕事体験。主催は北海道医療大学です。</p>
+      <p class="lead">沖縄県内の高校生を対象に、薬局・病院・歯科医院の現場で「本物」に触れるお仕事体験。主催は北海道医療大学、医療法人博愛会です。</p>
       <div class="cta-row">
         <a class="btn btn-main" data-apply href="#apply">参加を申し込む</a>
         <a class="btn btn-ghost" href="#course">コースを見る</a>
+        <a class="btn btn-pdf" href="files/pamphlet_2027.pdf" download="第4回_お仕事体験のご案内_パンフレット.pdf" target="_blank" rel="noopener"><span aria-hidden="true">⬇</span>パンフレット<small>（PDF）</small></a>
       </div>
     </div>
     <div class="tate" aria-hidden="true">
@@ -306,12 +326,13 @@
 <section id="course" class="cream">
   <div class="wrap">
     <div class="sec-head"><span class="en">02 — COURSE</span><h2>3つのお仕事体験</h2></div>
+    <p class="notice"><b>開催場所・実施事業所は現在調整中です。</b><span class="nb">最新情報はこのページで随時更新します。</span></p>
     <div class="course-row" data-course="pharmacist">
       <div class="c-date">3/27<small>土曜日 ／ 県内各事業所</small></div>
       <div>
         <h3>薬剤師インターンシップ</h3>
         <p>午前は薬局見学、午後は薬剤師のお仕事体験。調剤の流れや患者さんとの関わりを現場で学びます。</p>
-        <p style="font-size:13px">実施事業所（予定）：豊見城中央病院／あいらんど薬局／とくりん薬局／すこやか薬局／その他</p>
+        <p style="font-size:13px">実施事業所（予定）：豊見城中央病院／牧港中央病院／あいらんど薬局／とくりん薬局／すこやか薬局／その他</p>
       </div>
       <div class="seat"><div class="t">残り枠</div><div class="n"><span data-c-remain>—</span><small> 名 ／ 定員40名</small></div><div class="gauge"><i data-c-bar></i></div><div class="st" data-c-state>確認中</div></div>
     </div>
@@ -340,7 +361,7 @@
     <div class="sec-head"><span class="en">03 — SCHEDULE</span><h2>日程</h2></div>
     <div class="sched">
       <div><span class="d">3/13<small>土</small></span><h3>事前学習</h3><p>沖縄県立博物館・美術館 博物館講座室（那覇市おもろまち3-1-1）。現役大学生に直接質問できます。</p></div>
-      <div><span class="d">3/27<small>土</small></span><h3>薬剤師・リハビリテーション専門職</h3><p>県内各事業所にて。開催場所は決定次第お知らせします。</p></div>
+      <div><span class="d">3/27<small>土</small></span><h3>薬剤師・リハビリテーション専門職</h3><p>県内各事業所にて。開催場所は現在調整中につき、随時更新します。</p></div>
       <div><span class="d">3/28<small>日</small></span><h3>歯科医師</h3><p>午後のお仕事体験。現役の先生方が講師です。</p></div>
       <div><span class="d">27・28</span><h3>大学進学相談会</h3><p>父母の皆様への相談会も同時開催します。</p></div>
     </div>
@@ -472,7 +493,7 @@
 </section>
 
 <footer>
-  <p>主催：北海道医療大学　／　共催：北海道医療大学 後援会 沖縄支部、社会医療法人 友愛会　／　後援：沖縄県</p>
+  <p>主催：北海道医療大学、医療法人博愛会　／　共催：北海道医療大学 後援会 沖縄支部、社会医療法人 友愛会　／　後援：沖縄県</p>
   <p>運営事務局：株式会社JOY ON</p>
 </footer>
 
